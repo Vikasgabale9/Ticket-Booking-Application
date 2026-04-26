@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Ticket Details</title>
+</head>
+<body>
+    <h2>Your Booked Ticket</h2>
+    <table border="1">
+        <tr>
+            <th>Ticket ID</th>
+            <th>Status</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>DOB</th>
+            <th>Gender</th>
+            <th>Journey Date</th>
+            <th>Source</th>
+            <th>Destination</th>
+            <th>Train Number</th>
+        </tr>
+        <tr>
+            <td th:text="${ticket.ticketId}"></td>
+            <td th:text="${ticket.ticketStatus}"></td>
+            <td th:text="${ticket.name}"></td>
+            <td th:text="${ticket.email}"></td>
+            <td th:text="${ticket.dob}"></td>
+            <td th:text="${ticket.gender}"></td>
+            <td th:text="${ticket.doj}"></td>
+            <td th:text="${ticket.source}"></td>
+            <td th:text="${ticket.destination}"></td>
+            <td th:text="${ticket.trainNum}"></td>
+        </tr>
+    </table>
+    <a th:href="@{/tickets}">View All Tickets</a>
+</body>
+</html>

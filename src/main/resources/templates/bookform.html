@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Book Ticket</title>
+</head>
+<body>
+    <h2>Ticket Booking Form</h2>
+    <form th:action="@{/book}" th:object="${passanger}" method="post">
+        Name: <input type="text" th:field="*{name}" /><br/>
+        Email: <input type="email" th:field="*{email}" /><br/>
+        DOB: <input type="date" th:field="*{dob}" /><br/>
+        Gender: <input type="text" th:field="*{gender}" /><br/>
+        Journey Date: <input type="date" th:field="*{doj}" /><br/>
+        Source: <input type="text" th:field="*{source}" /><br/>
+        Destination: <input type="text" th:field="*{destination}" /><br/>
+        Train Number: <input type="text" th:field="*{trainNum}" /><br/>
+        <button type="submit">Book Ticket</button>
+    </form>
+    <a th:href="@{/tickets}">View All Tickets</a>
+</body>
+</html>
